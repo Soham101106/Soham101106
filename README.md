@@ -92,7 +92,7 @@ Every project is an opportunity to experiment, make mistakes, understand concept
 
 This GitHub profile documents my journey as an engineer — from exploring fundamentals to building practical applications.
 
-**Always learning. Always building. **
+**Always learning. Always building.**
 
 ---
 
