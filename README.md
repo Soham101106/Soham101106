@@ -1,80 +1,99 @@
-# Hey, I'm Soham! 👋
+# Hey, I'm Soham! 
 
 ### Computer Engineering Student | Aspiring AI/ML Engineer | Data Science Enthusiast
 
-I'm a Computer Engineering student passionate about building technology that solves real-world problems.
+I'm a Computer Engineering student interested in building intelligent applications and solving real-world problems through technology.
 
-I'm exploring the intersection of Artificial Intelligence, Machine Learning, Data Science and Software Development. I enjoy learning new technologies, experimenting with ideas and turning concepts into working projects.
+My interests lie at the intersection of **Artificial Intelligence, Machine Learning, Data Science and Software Development**. I enjoy experimenting with new technologies, understanding how things work and turning ideas into practical applications.
 
-Currently working towards becoming an AI/ML Engineer by strengthening my fundamentals and building practical, real-world applications.
+Currently, I'm strengthening my foundations in programming, mathematics, data analytics and machine learning while building projects that help me grow as an engineer.
 
 ---
 
-## 🚀 Featured Projects
+##  Featured Projects
 
 ### 🌍 [Planet Atlas](https://github.com/Soham101106/planet-atlas)
-An AI-powered historical knowledge exploration project combining semantic search, vector embeddings and Large Language Models to provide answers about historical topics.
+An AI-powered historical knowledge exploration system using Retrieval-Augmented Generation (RAG), semantic search, embeddings and Large Language Models.
+
+**Focus:** RAG | LLMs | Vector Embeddings | AI Applications
 
 ### 🏦 [Virtual Banking System](https://github.com/Soham101106/Virtual-Banking-System)
-A Java-based banking system project.
+A Java-based banking application exploring core programming concepts and banking operations.
+
+**Focus:** Java | Object-Oriented Programming
 
 ### 📸 [Insta-Vibe](https://github.com/Soham101106/Insta-Vibe)
 A JavaScript-based development project.
 
+**Focus:** JavaScript | Web Development
+
 ### ♟️ [Chess Game](https://github.com/Soham101106/Chess-Game)
 A chess game developed using Java.
 
+**Focus:** Java | Game Logic | OOP
+
 ### 📄 [Resume Parser](https://github.com/Soham101106/Resume-Parser)
-A web-based resume parsing project.
+A web-based project focused on extracting and processing resume information.
+
+**Focus:** Web Development | Data Extraction
 
 ### 💻 [Sentra Project](https://github.com/Soham101106/Sentra-Project)
 A JavaScript-based development project.
 
+**Focus:** JavaScript | Software Development
+
 ---
 
-## 🧠 Currently Learning
+## Currently Exploring
 
-- Python and SQL
-- NumPy, Pandas and Data Analytics
+- Python, SQL and Data Analytics
+- NumPy, Pandas and Data Visualization
 - Statistics and Mathematics for Machine Learning
-- Machine Learning and Deep Learning
+- Supervised and Unsupervised Learning
+- Deep Learning and Neural Networks
 - Large Language Models (LLMs)
 - Retrieval-Augmented Generation (RAG)
 - AI Engineering and Model Deployment
 
 ---
 
-## 🎯 My 2026–2027 Goals
+## Tech Stack
 
-- Build practical AI/ML projects.
-- Develop strong foundations in Machine Learning.
+**Languages**
+Python | Java | JavaScript | SQL
+
+**AI & Data Science**
+Machine Learning | NumPy | Pandas | Data Analytics | LLMs
+
+**Web Development**
+HTML | CSS | JavaScript | React | Node.js | Express | MongoDB
+
+**Tools & Platforms**
+Git | GitHub | VS Code | Jupyter Notebook
+
+---
+
+## Goals for 2026–2027
+
+- Build meaningful AI/ML applications.
+- Strengthen my understanding of Machine Learning and Data Science.
 - Explore LLMs, RAG and AI Engineering.
-- Work on real-world datasets and research.
-- Contribute to meaningful open-source projects.
-- Become industry-ready as an AI/ML Engineer.
+- Work with real-world datasets and practical use cases.
+- Contribute to open-source projects.
+- Grow into an industry-ready AI/ML Engineer.
 
 ---
 
-## 🛠️ Technologies & Tools
-
-**Languages:** Python, Java, JavaScript, SQL
-
-**AI/ML:** Machine Learning, Data Science, LLMs
-
-**Web Development:** HTML, JavaScript, MERN Stack
-
-**Tools:** Git, GitHub, VS Code
-
----
-
-## 📊 My Development Journey
+## My Development Philosophy
 
 I believe in learning by building.
 
-This GitHub profile is where I'll document my progress, share projects, experiment with ideas and continuously improve as an engineer.
+Every project is an opportunity to experiment, make mistakes, understand concepts and improve.
 
-**More projects coming soon. 🚀**
+This GitHub profile documents my journey as an engineer — from exploring fundamentals to building practical applications.
+
+**Always learning. Always building. **
 
 ---
 
-⭐ Thanks for visiting my profile!
+Thanks for visiting my profile!
