@@ -73,6 +73,12 @@ Git | GitHub | VS Code | Jupyter Notebook
 
 ---
 
+## GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Soham101106&show_icons=true&theme=transparent)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Soham101106&layout=compact&theme=transparent)
+
 ## Goals for 2026–2027
 
 - Build meaningful AI/ML applications.
